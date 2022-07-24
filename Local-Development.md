@@ -10,3 +10,10 @@
 
 1. Clone repository
     - `git clone https://github.com/umnsigmanu/website.git`
+2. Install correct Node version (10.16.0)
+    - If using NVM (recommended) `nvm use` - this will look at the `.nvmrc` file and install the correct version of Node used in the project (version 10.16.0)
+3. Install dependencies
+    - `npm install`
+4. Run website locally
+    - `npm start`
+5. Open web browser and navigate to `http://localhost:8000`
