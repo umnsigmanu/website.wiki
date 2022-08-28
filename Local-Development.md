@@ -4,7 +4,7 @@
     * Install options
       * [NVM](https://github.com/nvm-sh/nvm#installing-and-updating) (Node Version Manager) - Recommended
       * [Node 10.16.0 direct download](https://nodejs.org/download/release/v10.16.0/)
-* [Git](https://github.com/git-guides/install-git) (Version control software)
+* [GitHub Desktop](https://desktop.github.com/) (Version control software)
 
 ***
 
