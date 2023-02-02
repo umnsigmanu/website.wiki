@@ -13,7 +13,7 @@ Download the following programs:
 
 2. Install Node
     - Open VS Code
-    - 
+    - On the task bar, click "Terminal" -> "New Terminal"
 
 3. Install dependencies
     - `npm install`
