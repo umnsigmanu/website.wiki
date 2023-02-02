@@ -2,7 +2,7 @@
 
 Download the following programs:
 * GitHub Desktop - [download here](https://desktop.github.com/) (Version control software)
-*[NVM](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/) (Node Version Manager)
+* [NVM](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/) (Node Version Manager)
 * VS Code (code editor) - https://code.visualstudio.com/
 
 ***
