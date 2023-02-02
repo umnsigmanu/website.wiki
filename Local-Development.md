@@ -1,12 +1,8 @@
 # Requirements
 
 Download the following programs:
-* NodeJS Version 10.16.0 (JavaScript runtime)
-    * Install options
-      * [NVM](https://github.com/nvm-sh/nvm#installing-and-updating) (Node Version Manager) - Recommended
-      * [Node 10.16.0 direct download](https://nodejs.org/download/release/v10.16.0/)
-* Git https://git-scm.com/download/win
 * GitHub Desktop - [download here](https://desktop.github.com/) (Version control software)
+*[NVM](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/) (Node Version Manager)
 * VS Code (code editor) - https://code.visualstudio.com/
 
 ***
