@@ -7,7 +7,8 @@ Download the following programs:
 
 ***
 
-1. Clone repository
+1. Download repository
+    - Go to https://github.com/umnsigmanu/website
     - `git clone https://github.com/umnsigmanu/website.git`
 2. Install correct Node version (10.16.0)
     - If using NVM (recommended) run `nvm use` - this will look at the `.nvmrc` file and install the correct version of Node used in the project (version 10.16.0)
