@@ -14,6 +14,9 @@ Download the following programs:
 2. Install Node
     - Open VS Code
     - On the task bar, click "Terminal" -> "New Terminal"
+    - Ensure this says "Bash"
+![image](https://user-images.githubusercontent.com/10392076/216201854-c9303d11-08dc-422b-99b3-e1a6e3d06c19.png)
+
 
 3. Install dependencies
     - `npm install`
