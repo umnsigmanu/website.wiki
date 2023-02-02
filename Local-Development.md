@@ -1,5 +1,6 @@
 # Requirements
 
+Download the following programs:
 * NodeJS Version 10.16.0 (JavaScript runtime)
     * Install options
       * [NVM](https://github.com/nvm-sh/nvm#installing-and-updating) (Node Version Manager) - Recommended
