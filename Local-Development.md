@@ -18,4 +18,4 @@
     - `npm install`
 4. Run website locally
     - `npm start`
-5. Open web browser and navigate to `http://localhost:8000`
+5. Open web browser and navigate to `http://localhost:3000`
