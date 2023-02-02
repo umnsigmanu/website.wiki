@@ -8,8 +8,8 @@ Download the following programs:
 ***
 
 1. Download repository
-  - Go to https://github.com/umnsigmanu/website
-  - Click "Code" -> "Open in GitHub Desktop"
+    - Go to https://github.com/umnsigmanu/website
+    - Click "Code" -> "Open in GitHub Desktop"
 2. Install correct Node version (10.16.0)
 
 3. Install dependencies
